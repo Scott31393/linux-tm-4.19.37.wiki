@@ -28,9 +28,10 @@
 
 `$ gedit ~/.bashrc`
 
-<p>Add:</p>
+<p>Append:</p>
 
 `#export ARCH=arm64` (remember for u-boot use ARCH=arm)
+
 `#export CROSS_COMPILE=/opt/gcc-linaro-7.4.1-2019.02-i686_aarch64-linux-gnu/bin/aarch64-linux-gnu`
 
 <h2>Test the Toolchain</h2>
