@@ -34,7 +34,7 @@
 
 `#export CROSS_COMPILE=/opt/gcc-linaro-7.4.1-2019.02-i686_aarch64-linux-gnu/bin/aarch64-linux-gnu`
 
-<h2>Test the Toolchain</h2>
+<h2>Compile Kernel</h2>
 
 <p>Then in the root Kernel folder you can type for test.<p>
 
@@ -45,4 +45,11 @@
 `$ make -j16`
 
 
+<h2>Compile U-Boot</h2>
+<p>Modify ARCH=arm64 to ARCH=arm in ~/.bashrc, then in the root U-Boot folder you can type for test.</p>
 
+`$ git clone https://github.com/Scott31393/u-boot-tm-2018.09.git`
+
+`$ cd u-boot-tm-2018.09`
+
+`$ make -j16`
