@@ -44,6 +44,8 @@
 
 `$ cd linux-tm-4.19.37`
 
+`$ make bcm2837_defconfig`
+
 `$ make -j16`
 
 
@@ -54,4 +56,7 @@
 
 `$ cd u-boot-tm-2018.09`
 
+`$ make rpi_3_defconfig`
+
 `$ make -j16`
+
