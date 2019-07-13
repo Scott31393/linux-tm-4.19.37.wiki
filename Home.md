@@ -37,6 +37,8 @@
 
 <p>Then in the root Kernel folder you can type for test.<p>
 
+`$ git clone https://github.com/Scott31393/linux-tm-4.19.37.git`
+
 `$ cd linux-tm-4.19.37`
 
 `$ make -j16`
