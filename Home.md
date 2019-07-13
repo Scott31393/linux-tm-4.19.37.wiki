@@ -34,6 +34,8 @@
 
 `#export CROSS_COMPILE=/opt/gcc-linaro-7.4.1-2019.02-i686_aarch64-linux-gnu/bin/aarch64-linux-gnu`
 
+<h1>Compile Kernel and U-Boot</h1>
+
 <h2>Compile Kernel</h2>
 
 <p>Then in the root Kernel folder you can type for test.<p>
